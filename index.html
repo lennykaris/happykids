@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Kids — Demo Site | Keeping Children in [Town], Kenya in School</title>
+  <meta name="description"
+    content="Demo site for Happy Kids, a community charity keeping children in [Town], Kenya in school by paying school fees, providing uniforms and books, and running a free weekly study club.">
+
+  <!-- Open Graph tags -->
+  <meta property="og:title" content="Every child in [Town] deserves a desk — Happy Kids (Demo)">
+  <meta property="og:description"
+    content="KES 500 buys a month of books. KES 6,000 pays a full term of fees. Support children in [Town], Kenya to stay in school.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_KE">
+  <meta property="og:image" content="assets/hero-classroom.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Two fonts only: Lora (friendly serif for headings) and DM Sans (clean sans-serif for body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="demo-banner" role="note" aria-label="Demo site notice">
+    <div class="container">
+      <strong>Demo site:</strong> Preview for Happy Kids using sample figures, sample stories, and placeholder payment details.
+    </div>
+  </div>
+
+  <!-- Minimal Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Happy Kids home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Happy Kids</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#stories">Stories</a>
+        <a href="#ways-to-help">Ways to help</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#donate" class="btn btn-primary btn-sm">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">[Town], Kenya &bull; Community School Fund</p>
+          <h1>Every child in [Town] deserves a desk.</h1>
+          <p class="hero-subline">KES 500 buys a month of books. KES 6,000 pays a full term of fees.</p>
+          <div class="hero-actions">
+            <a href="#donate" class="btn btn-primary btn-lg">Donate Now</a>
+            <a href="#volunteer" class="btn btn-secondary btn-lg">Become a Volunteer</a>
+          </div>
+          <p class="hero-note">100% community-run in [Town]. Weekly free study club every Saturday.</p>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero-classroom.jpg"
+            alt="Kenyan primary school children in green and white uniforms sitting together at a wooden desk, writing in exercise books."
+            width="800" height="600" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Number strip -->
+    <section class="stats-strip" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-header-inline">
+          <h2 id="stats-heading" class="visually-hidden">Our work in numbers</h2>
+          <span class="editable-badge">Placeholder numbers &mdash; easy to edit</span>
+        </div>
+        <dl class="stats-grid">
+          <div class="stat-item">
+            <dt>Children in school</dt>
+            <dd data-editable-stat="children">142</dd>
+          </div>
+          <div class="stat-item">
+            <dt>Books given</dt>
+            <dd data-editable-stat="books">1,850</dd>
+          </div>
+          <div class="stat-item">
+            <dt>Active volunteers</dt>
+            <dd data-editable-stat="volunteers">24</dd>
+          </div>
+          <div class="stat-item">
+            <dt>Years running</dt>
+            <dd data-editable-stat="years">4</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 3: The problem -->
+    <section id="problem" class="section section-tint" aria-labelledby="problem-heading">
+      <div class="container narrow">
+        <h2 id="problem-heading">Why children miss class</h2>
+        <div class="problem-copy">
+          <p>On the first Monday of term, a child in [Town] is sent home at the school gate over a KES 2,000 fee
+            balance.</p>
+          <p>Without exercise books or a clean uniform, missing one week quickly turns into missing the whole term.</p>
+          <p>When neighbours step in before a child falls behind, that child stays at their desk.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Stories -->
+    <section id="stories" class="section" aria-labelledby="stories-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2>Children staying in school</h2>
+          <p class="section-lead">Real neighbours, real desks. Replace these three sample cards with local stories and
+            signed consent before launch.</p>
+        </div>
+
+        <div class="stories-grid">
+          <!-- Story 1: Grace, 11 -->
+          <article class="story-card">
+            <div class="story-media">
+              <img src="assets/story-grace.jpg"
+                alt="Grace, an 11-year-old Kenyan schoolgirl in uniform, writing in an open exercise book at a wooden study club table."
+                width="600" height="450" loading="lazy" decoding="async">
+              <span class="sample-tag">Sample story</span>
+            </div>
+            <div class="story-body">
+              <h3>Grace, 11</h3>
+              <p class="story-text">
+                <strong>Before:</strong> Grace walked 6 km each morning and often missed class when her aunt could not
+                cover term fees or buy new exercise books.
+                <strong>After:</strong> With her fees paid and a seat at our Saturday study club table, she now finishes
+                her maths homework on time and has not missed a single day this term.
+              </p>
+            </div>
+          </article>
+
+          <!-- Story 2: Brian, 9 -->
+          <article class="story-card">
+            <div class="story-media">
+              <img src="assets/story-brian.jpg"
+                alt="Brian, a 9-year-old Kenyan schoolboy in uniform, holding schoolbooks outside a brick primary school classroom."
+                width="600" height="450" loading="lazy" decoding="async">
+              <span class="sample-tag">Sample story</span>
+            </div>
+            <div class="story-body">
+              <h3>Brian, 9</h3>
+              <p class="story-text">
+                <strong>Before:</strong> Brian shared one worn reader with three cousins and stayed home on cold
+                mornings because his school sweater was torn.
+                <strong>After:</strong> He now has his own uniform, a full set of books, and reads aloud with a
+                volunteer tutor every Saturday morning at the community hall.
+              </p>
+            </div>
+          </article>
+
+          <!-- Story 3: Amina, 13 -->
+          <article class="story-card">
+            <div class="story-media">
+              <img src="assets/story-amina.jpg"
+                alt="Amina, a 13-year-old Kenyan schoolgirl in uniform, reading a science textbook at a wooden table with classmates nearby."
+                width="600" height="450" loading="lazy" decoding="async">
+              <span class="sample-tag">Sample story</span>
+            </div>
+            <div class="story-body">
+              <h3>Amina, 13</h3>
+              <p class="story-text">
+                <strong>Before:</strong> Amina was sent home mid-term over a KES 2,500 balance and had nowhere quiet to
+                revise for her Grade 7 exams.
+                <strong>After:</strong> Her term balance was cleared the same week, and she now studies with two
+                classmates under a solar lamp at the weekly study club.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Where your money goes -->
+    <section id="transparency" class="section section-tint" aria-labelledby="money-heading">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2 id="money-heading">Where your money goes</h2>
+          <p class="section-lead">Every shilling is accounted for. Placeholder breakdown shown below.</p>
+        </div>
+
+        <div class="chart-card" role="region" aria-label="Spending breakdown bar chart">
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span class="bar-label">School fees</span>
+              <span class="bar-value">70%</span>
+            </div>
+            <div class="bar-track" aria-hidden="true">
+              <div class="bar-fill bar-fill-fees" style="width: 70%;"></div>
+            </div>
+            <p class="bar-note">Paid directly to local primary and secondary schools in [Town].</p>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span class="bar-label">Books &amp; uniforms</span>
+              <span class="bar-value">20%</span>
+            </div>
+            <div class="bar-track" aria-hidden="true">
+              <div class="bar-fill bar-fill-books" style="width: 20%;"></div>
+            </div>
+            <p class="bar-note">Exercise books, textbooks, pens, school sweaters, and shoes.</p>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span class="bar-label">Running costs</span>
+              <span class="bar-value">10%</span>
+            </div>
+            <div class="bar-track" aria-hidden="true">
+              <div class="bar-fill bar-fill-ops" style="width: 10%;"></div>
+            </div>
+            <p class="bar-note">Study club space, drinking water, and basic admin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Ways to help -->
+    <section id="ways-to-help" class="section" aria-labelledby="ways-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="ways-heading">Ways to help</h2>
+          <p class="section-lead">Pick the way that fits you today. Every option goes straight to keeping a child in
+            class.</p>
+        </div>
+
+        <div class="ways-grid">
+          <article class="way-card">
+            <h3>Donate once</h3>
+            <p>Cover a month of books or clear an urgent fee balance so a child returns to class this week.</p>
+            <button type="button" class="btn btn-primary" data-help-action="donate-once">Donate once</button>
+          </article>
+
+          <article class="way-card">
+            <h3>Sponsor a child monthly</h3>
+            <p>Keep one child in uniform, books, and paid fees across the entire school year.</p>
+            <button type="button" class="btn btn-primary" data-help-action="sponsor-monthly">Sponsor monthly</button>
+          </article>
+
+          <article class="way-card">
+            <h3>Volunteer as a tutor</h3>
+            <p>Spend two hours on Saturday helping children read, solve maths, and finish homework.</p>
+            <button type="button" class="btn btn-secondary" data-help-action="volunteer-tutor">Volunteer as a
+              tutor</button>
+          </article>
+
+          <article class="way-card">
+            <h3>Give books or uniforms</h3>
+            <p>Drop off clean uniforms, shoes, or primary school textbooks at our [Town] collection point.</p>
+            <button type="button" class="btn btn-secondary" data-help-action="give-items">Give books or
+              uniforms</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Donation box -->
+    <section id="donate" class="section section-tint" aria-labelledby="donate-heading">
+      <div class="container narrow">
+        <div class="donate-box">
+          <div class="donate-header">
+            <h2 id="donate-heading">Send a child to class today</h2>
+            <p>Choose an amount, pick M-Pesa or card, and see what your gift pays for.</p>
+          </div>
+
+          <!-- Monthly toggle -->
+          <div class="frequency-toggle" role="group" aria-label="Donation frequency">
+            <button type="button" class="freq-btn is-active" data-frequency="once" aria-pressed="true">One-time</button>
+            <button type="button" class="freq-btn" data-frequency="monthly" aria-pressed="false">Monthly</button>
+          </div>
+
+          <!-- Preset amounts -->
+          <div class="amount-grid" role="group" aria-label="Donation amount in Kenyan Shillings">
+            <button type="button" class="amount-card" data-amount="500" aria-pressed="false">
+              <span class="amount-value">KES 500</span>
+              <span class="amount-impact">1 month of books</span>
+            </button>
+
+            <button type="button" class="amount-card is-selected" data-amount="1000" aria-pressed="true">
+              <span class="amount-value">KES 1,000</span>
+              <span class="amount-impact">2 months of books</span>
+            </button>
+
+            <button type="button" class="amount-card" data-amount="2500" aria-pressed="false">
+              <span class="amount-value">KES 2,500</span>
+              <span class="amount-impact">A uniform and shoes</span>
+            </button>
+
+            <div class="amount-card amount-custom-wrap">
+              <label for="custom-amount" class="amount-custom-label">Custom (KES)</label>
+              <input type="text" id="custom-amount" name="custom_amount" inputmode="numeric" pattern="[0-9]*"
+                placeholder="e.g. 6000" aria-describedby="custom-amount-hint">
+              <span id="custom-amount-hint" class="amount-impact">KES 6,000 = 1 full term</span>
+            </div>
+          </div>
+
+          <!-- Live impact statement -->
+          <div id="donation-impact-banner" class="impact-banner" role="status" aria-live="polite">
+            Your KES 1,000 buys 2 months of books for one child.
+          </div>
+
+          <!-- Payment methods: M-Pesa Paybill + Card placeholder -->
+          <div class="payment-methods">
+            <div class="payment-panel mpesa-panel">
+              <div class="panel-top">
+                <h3>Give via M-Pesa Paybill</h3>
+                <span class="panel-tag">Instant &amp; zero card fees</span>
+              </div>
+              <ol class="mpesa-steps">
+                <li>Open M-Pesa &rarr; Lipa na M-Pesa &rarr; Paybill</li>
+                <li>Enter Business Number: <strong id="paybill-number">000000</strong> <span
+                    class="placeholder-note">(Placeholder)</span></li>
+                <li>Account Name: <strong>Happy Kids</strong></li>
+                <li>Enter Amount: <strong id="mpesa-amount-display">KES 1,000</strong></li>
+              </ol>
+              <div class="copy-row">
+                <button type="button" id="copy-paybill-btn" class="btn btn-primary">
+                  Copy Paybill 000000
+                </button>
+                <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="payment-panel card-panel">
+              <div class="panel-top">
+                <h3>Give by Card</h3>
+                <span class="panel-tag">Placeholder</span>
+              </div>
+              <p>Visa, Mastercard, and international donor support can be connected here via Paystack or Flutterwave.
+              </p>
+              <button type="button" id="card-placeholder-btn" class="btn btn-secondary">
+                Pay <span id="card-amount-display">KES 1,000</span> by Card (Demo)
+              </button>
+              <p id="card-placeholder-msg" class="card-demo-msg" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Trust -->
+    <section id="trust" class="section" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="trust-heading">Built on open books</h2>
+          <p class="section-lead">You deserve to know where every shilling goes and who is running the club.</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <h3>Registered community charity</h3>
+            <p>Registration No: <strong>[CBO/REG/0000/202X]</strong> (placeholder &mdash; replace with official
+              certificate number).</p>
+          </div>
+
+          <div class="trust-item">
+            <h3>Annual report</h3>
+            <p>Read every receipt, school fee payment, and study club expense in one plain document.</p>
+            <a href="#trust" id="annual-report-link" class="text-link">View 2025 Annual Report (PDF placeholder)</a>
+          </div>
+
+          <div class="trust-item">
+            <h3>Monthly photo update</h3>
+            <p>Every donor receives a short monthly update with classroom photos and study club attendance from [Town].
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Volunteer form -->
+    <section id="volunteer" class="section section-tint" aria-labelledby="volunteer-heading">
+      <div class="container narrow">
+        <div class="form-card">
+          <h2 id="volunteer-heading">Volunteer in [Town]</h2>
+          <p class="form-lead">Give two hours on a Saturday, help collect books, or lend a hand with local admin.</p>
+
+          <form id="volunteer-form" aria-labelledby="volunteer-heading" novalidate>
+            <div class="field">
+              <label for="vol-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="vol-name" name="name" autocomplete="name" required minlength="2" maxlength="100"
+                enterkeyhint="next" data-error="vol-name-error">
+              <div id="vol-name-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please enter your full name (at least 2 characters).
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="vol-phone">Phone number (Kenya / WhatsApp) <span class="req"
+                  aria-hidden="true">*</span></label>
+              <span id="vol-phone-hint" class="hint">Format: 0712 345 678 or +254 712 345 678</span>
+              <input type="tel" id="vol-phone" name="phone" autocomplete="tel" inputmode="tel" required
+                pattern="^(?:\+?254|0)[17]\d{8}$|^(?:\+?254|0)[\s\-]?[17]\d{2}[\s\-]?\d{3}[\s\-]?\d{3}$"
+                aria-describedby="vol-phone-hint" enterkeyhint="next" data-error="vol-phone-error">
+              <div id="vol-phone-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Enter a valid Kenyan phone number, such as 0712 345 678.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="vol-offer">What you offer <span class="req" aria-hidden="true">*</span></label>
+              <select id="vol-offer" name="offer" required data-error="vol-offer-error">
+                <option value="">Choose how you would like to help</option>
+                <option value="Tutoring at the Saturday study club">Tutoring at the Saturday study club</option>
+                <option value="Donating or collecting books and uniforms">Donating or collecting books and uniforms
+                </option>
+                <option value="Transport or local logistics">Transport or local logistics</option>
+                <option value="Fundraising or administration">Fundraising or administration</option>
+              </select>
+              <div id="vol-offer-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please choose what you can offer.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="vol-availability">Availability <span class="req" aria-hidden="true">*</span></label>
+              <span id="vol-availability-hint" class="hint">For example: Saturday mornings, weekday afternoons, or once
+                a month.</span>
+              <input type="text" id="vol-availability" name="availability" required minlength="3" maxlength="120"
+                aria-describedby="vol-availability-hint" enterkeyhint="done" data-error="vol-availability-error">
+              <div id="vol-availability-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please share when you are available (at least 3
+                characters).
+              </div>
+            </div>
+
+            <button type="submit" id="vol-submit-btn" class="btn btn-primary btn-lg btn-full">
+              Sign up to volunteer
+            </button>
+
+            <div id="vol-form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing call to action -->
+    <section class="closing-cta section" aria-labelledby="closing-heading">
+      <div class="container narrow text-center">
+        <h2 id="closing-heading">A child is waiting for a desk. Give one.</h2>
+        <a href="#donate" class="btn btn-primary btn-xl">Donate Now</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 11: Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Happy Kids</p>
+        <p class="footer-desc">Community school fees, uniforms, books, and a free weekly study club in [Town], Kenya.
+        </p>
+        <p class="footer-reg">Demo site &bull; Registration No: [CBO/REG/0000/202X]</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-list">
+          <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+          <li><a href="mailto:hello@happykids.or.ke">hello@happykids.or.ke</a></li>
+          <li>[Town], Kenya</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Connect</h3>
+        <ul class="footer-list">
+          <li><a href="https://wa.me/254700000000" target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>
+          <li><a href="#top" aria-label="Facebook page placeholder">Facebook (placeholder)</a></li>
+          <li><a href="#top" aria-label="Instagram page placeholder">Instagram (placeholder)</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Donate button on mobile -->
+  <div class="mobile-sticky-donate" id="mobile-sticky-donate">
+    <a href="#donate" class="btn btn-primary btn-full">Donate Now</a>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+
+</html>
