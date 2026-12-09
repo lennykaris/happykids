@@ -32,7 +32,8 @@
 
   <div class="demo-banner" role="note" aria-label="Demo site notice">
     <div class="container">
-      <strong>Demo site:</strong> Preview for Happy Kids using sample figures, sample stories, and placeholder payment details.
+      <strong>Demo site:</strong> Preview for Happy Kids using sample figures, sample stories, and placeholder payment
+      details.
     </div>
   </div>
 
@@ -46,8 +47,10 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="#stories">Stories</a>
         <a href="#ways-to-help">Ways to help</a>
+        <a href="#trust">Open books</a>
         <a href="#volunteer">Volunteer</a>
-        <a href="#donate" class="btn btn-primary btn-sm">Donate</a>
+        <a href="tel:+254700000000" class="nav-phone">+254 700 000 000</a>
+        <a href="#donate" class="btn btn-primary btn-sm">Donate Now</a>
       </nav>
     </div>
   </header>
@@ -57,8 +60,8 @@
     <section id="top" class="hero section">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">[Town], Kenya &bull; Community School Fund</p>
-          <h1>Every child in [Town] deserves a desk.</h1>
+          <p class="eyebrow">Kenya &bull; Community School Fund</p>
+          <h1>Every child in Kenya deserves a desk.</h1>
           <p class="hero-subline">KES 500 buys a month of books. KES 6,000 pays a full term of fees.</p>
           <div class="hero-actions">
             <a href="#donate" class="btn btn-primary btn-lg">Donate Now</a>
@@ -67,9 +70,39 @@
           <p class="hero-note">100% community-run in [Town]. Weekly free study club every Saturday.</p>
         </div>
         <div class="hero-media">
-          <img src="assets/hero-classroom.jpg"
-            alt="Kenyan primary school children in green and white uniforms sitting together at a wooden desk, writing in exercise books."
-            width="800" height="600" fetchpriority="high" decoding="async">
+          <div class="hero-collage">
+            <span class="accent-dot dot-yellow" aria-hidden="true"></span>
+            <span class="accent-dot dot-green" aria-hidden="true"></span>
+            <span class="accent-dot dot-sage" aria-hidden="true"></span>
+            <svg class="hero-svg-frame" viewBox="0 0 560 520" role="img" aria-label="Kenyan primary school children in green and white uniforms sitting together at a wooden desk, writing in exercise books.">
+              <defs>
+                <clipPath id="hero-pill-mask">
+                  <rect x="65" y="125" width="128" height="310" rx="64" transform="rotate(38 129 280)" />
+                  <rect x="208" y="45" width="140" height="430" rx="70" transform="rotate(38 278 260)" />
+                  <rect x="360" y="95" width="128" height="320" rx="64" transform="rotate(38 424 255)" />
+                </clipPath>
+              </defs>
+              <image
+                href="assets/hero-classroom.jpg"
+                x="0"
+                y="0"
+                width="560"
+                height="520"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#hero-pill-mask)"
+              />
+            </svg>
+            <!-- Preload hint for LCP image -->
+            <img
+              src="assets/hero-classroom.jpg"
+              alt=""
+              class="visually-hidden"
+              width="800"
+              height="600"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
         </div>
       </div>
     </section>
@@ -104,13 +137,30 @@
 
     <!-- Section 3: The problem -->
     <section id="problem" class="section section-tint" aria-labelledby="problem-heading">
-      <div class="container narrow">
-        <h2 id="problem-heading">Why children miss class</h2>
-        <div class="problem-copy">
-          <p>On the first Monday of term, a child in [Town] is sent home at the school gate over a KES 2,000 fee
-            balance.</p>
-          <p>Without exercise books or a clean uniform, missing one week quickly turns into missing the whole term.</p>
-          <p>When neighbours step in before a child falls behind, that child stays at their desk.</p>
+      <div class="container problem-grid">
+        <div class="circle-cluster" aria-hidden="true">
+          <span class="accent-dot dot-yellow cluster-dot-1"></span>
+          <span class="accent-dot dot-green cluster-dot-2"></span>
+          <div class="circle-main">
+            <img src="assets/story-grace.jpg" alt="" width="400" height="400" loading="lazy" decoding="async">
+          </div>
+          <div class="circle-sub circle-sub-top">
+            <img src="assets/story-brian.jpg" alt="" width="200" height="200" loading="lazy" decoding="async">
+          </div>
+          <div class="circle-sub circle-sub-bottom">
+            <img src="assets/story-amina.jpg" alt="" width="160" height="160" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="problem-content">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-heading">Why children miss class</h2>
+          <div class="problem-copy">
+            <p>On the first Monday of term, a child in [Town] is sent home at the school gate over a KES 2,000 fee
+              balance.</p>
+            <p>Without exercise books or a clean uniform, missing one week quickly turns into missing the whole term.</p>
+            <p>When neighbours step in before a child falls behind, that child stays at their desk.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -118,10 +168,10 @@
     <!-- Section 4: Stories -->
     <section id="stories" class="section" aria-labelledby="stories-heading">
       <div class="container">
-        <div class="section-head">
-          <h2>Children staying in school</h2>
-          <p class="section-lead">Real neighbours, real desks. Replace these three sample cards with local stories and
-            signed consent before launch.</p>
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Real neighbours</p>
+          <h2 id="stories-heading">Children staying in school</h2>
+          <p class="section-lead">Replace these three sample cards with local stories and signed consent before launch.</p>
         </div>
 
         <div class="stories-grid">
@@ -188,7 +238,8 @@
     <!-- Section 5: Where your money goes -->
     <section id="transparency" class="section section-tint" aria-labelledby="money-heading">
       <div class="container narrow">
-        <div class="section-head">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Transparency</p>
           <h2 id="money-heading">Where your money goes</h2>
           <p class="section-lead">Every shilling is accounted for. Placeholder breakdown shown below.</p>
         </div>
@@ -233,7 +284,8 @@
     <!-- Section 6: Ways to help -->
     <section id="ways-to-help" class="section" aria-labelledby="ways-heading">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Get involved</p>
           <h2 id="ways-heading">Ways to help</h2>
           <p class="section-lead">Pick the way that fits you today. Every option goes straight to keeping a child in
             class.</p>
@@ -241,27 +293,47 @@
 
         <div class="ways-grid">
           <article class="way-card">
-            <h3>Donate once</h3>
-            <p>Cover a month of books or clear an urgent fee balance so a child returns to class this week.</p>
+            <div class="way-top">
+              <div class="way-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <h3>Donate once</h3>
+              <p>Cover a month of books or clear an urgent fee balance so a child returns to class this week.</p>
+            </div>
             <button type="button" class="btn btn-primary" data-help-action="donate-once">Donate once</button>
           </article>
 
           <article class="way-card">
-            <h3>Sponsor a child monthly</h3>
-            <p>Keep one child in uniform, books, and paid fees across the entire school year.</p>
+            <div class="way-top">
+              <div class="way-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </div>
+              <h3>Sponsor a child monthly</h3>
+              <p>Keep one child in uniform, books, and paid fees across the entire school year.</p>
+            </div>
             <button type="button" class="btn btn-primary" data-help-action="sponsor-monthly">Sponsor monthly</button>
           </article>
 
           <article class="way-card">
-            <h3>Volunteer as a tutor</h3>
-            <p>Spend two hours on Saturday helping children read, solve maths, and finish homework.</p>
+            <div class="way-top">
+              <div class="way-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3>Volunteer as a tutor</h3>
+              <p>Spend two hours on Saturday helping children read, solve maths, and finish homework.</p>
+            </div>
             <button type="button" class="btn btn-secondary" data-help-action="volunteer-tutor">Volunteer as a
               tutor</button>
           </article>
 
           <article class="way-card">
-            <h3>Give books or uniforms</h3>
-            <p>Drop off clean uniforms, shoes, or primary school textbooks at our [Town] collection point.</p>
+            <div class="way-top">
+              <div class="way-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <h3>Give books or uniforms</h3>
+              <p>Drop off clean uniforms, shoes, or primary school textbooks at our [Town] collection point.</p>
+            </div>
             <button type="button" class="btn btn-secondary" data-help-action="give-items">Give books or
               uniforms</button>
           </article>
@@ -356,7 +428,8 @@
     <!-- Section 8: Trust -->
     <section id="trust" class="section" aria-labelledby="trust-heading">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Accountability</p>
           <h2 id="trust-heading">Built on open books</h2>
           <p class="section-lead">You deserve to know where every shilling goes and who is running the club.</p>
         </div>
